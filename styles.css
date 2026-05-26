@@ -28,6 +28,7 @@
 
 html {
     box-sizing: border-box;
+    height: 100%;
 }
 
 * {
@@ -36,110 +37,51 @@ html {
     box-sizing: inherit;
 }
 
-body > p {
+#last-update {
     position: fixed;
-    right: 0;
     top: 0;
-    font-family: 'Murencho', sans-serif;
+    right: 0;
     background-color: white;
+
+}
+
+img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+figure {
+    width: 260px;
+    height: 310px;
+    margin: 0 auto;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+}
+
+body {
+    font-family: 'Murencho';
+    font-size: 400;
+    min-height: 100%;
 }
 
 main {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: stretch;
-    flex-wrap: wrap;
-    gap: 2rem;
-    margin: 2rem;
-    font-family: 'Murencho', sans-serif;
-    font-weight: 400;
-}
-
-p {
-    line-height: 1.14;
-    margin-bottom: 1rem;
-}
-
-
-h1, h2 {
-    font-family: 'Instrument Serif', serif;
-    font-weight: 400;
-    font-size: 2.4rem;
-    margin-bottom: 1rem;
-}
-
-#topic {
-    font-weight: 400;
-    font-size: 3.2rem;
-    border-bottom: 2px solid var(--dark-spruce);
-}
-/* main > *{
+    width: 130ch;
     border: 1px solid black;
-} */
+    margin: 2rem auto;
+    display: grid;
+    column-gap: 10ch;
+    grid-template-columns: 1fr 2fr;
+    
+}
 
-section {
-    width: 50ch;
-    background-color: var(--dusty-olive);
-    color: var(--tea-green);
-    padding: 1rem;
+section, header {
+    width: 60ch;
+    border: 1px solid black;
 }
 
 header {
     display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-}
-
-@media all and (max-width: 1050px) {
-    section {
-        width: 92%;
-    }
-
-    header {
-        flex-direction: row;
-    }
-}
-
-li {
-    margin-bottom: 1rem;
-}
-
-#selected-works li, #open-access li  {
-    list-style-position: inside;
-}
-
-img {
-    width: 200px;
-}
-
-figure {
-    width: 250;
-    margin: 2rem auto;
-    border: 2px solid var(--dark-spruce);
-    padding: 1rem;
-}
-
-figcaption {
-    text-align: center;
-}
-
-
-#general-info li{
-    list-style: none;
-    color: var(--powder-blush);
-}
-
-
-a {
-    color: var(--powder-blush);
-    text-decoration: none;
-}
-
-
-
-a:hover {
-    transition: background-color 0.3s ease;
-    background-color: var(--midnight-violet);
 }

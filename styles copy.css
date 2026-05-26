@@ -1,0 +1,135 @@
+:root {
+--dusty-olive: #5c7457ff;
+--dark-spruce: #214e34ff;
+--mint-cream: #f1fffaff;
+--tea-green: #ccfccbff;
+--celadon: #96e6b3ff;
+
+--dusty-olive: #5c7457ff;
+--powder-blush: #f7b2adff;
+--tea-green: #cadf9eff;
+--midnight-violet: #361134ff;
+}
+
+
+@font-face {
+    font-family: 'Murencho';
+    src: url(./fonts/Murecho-Regular.woff2) format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Murencho';
+        src: url(./fonts/Murecho-Bold.woff2) format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+
+html {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+
+body > p {
+    position: fixed;
+    right: 0;
+    top: 0;
+    font-family: 'Murencho', sans-serif;
+    background-color: white;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 4rem;
+    margin: 4rem;
+    font-family: 'Murencho', sans-serif;
+    font-weight: 400;
+}
+
+p {
+    line-height: 1.14;
+    margin-bottom: 1rem;
+}
+
+
+h1, h2 {
+    font-family: 'Instrument Serif', serif;
+    font-weight: 400;
+    font-size: 2.4rem;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+}
+
+#topic {
+    font-weight: 400;
+    font-size: 3.2rem;
+    border-bottom: 2px solid var(--dark-spruce);
+}
+/* main > *{
+    border: 1px solid black;
+} */
+
+section {
+    margin-top: -2rem;
+    width: 55ch;
+    background-color: var(--dusty-olive);
+    color: var(--tea-green);
+    padding: 1rem;
+}
+
+#general-info {
+    width: 40ch;
+}
+
+
+li {
+    margin-bottom: 1rem;
+}
+
+#selected-works li, #open-access li  {
+    list-style-position: inside;
+}
+
+img {
+    width: 200px;
+}
+
+figure {
+    width: 250px;
+    margin: 2rem auto;
+    border: 2px solid var(--dark-spruce);
+    padding: 1rem;
+}
+
+figcaption {
+    text-align: center;
+}
+
+
+#general-info li{
+    list-style: none;
+    color: var(--powder-blush);
+}
+
+
+a {
+    color: var(--powder-blush);
+    text-decoration: none;
+}
+
+
+
+a:hover {
+    transition: background-color 0.3s ease;
+    background-color: var(--midnight-violet);
+}
